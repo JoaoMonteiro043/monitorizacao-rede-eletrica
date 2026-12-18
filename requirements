@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+requests
+streamlit>=1.37
+pandas>=2.0
+altair
